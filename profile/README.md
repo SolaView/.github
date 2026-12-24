@@ -7,7 +7,7 @@
 
 **We’re a small team in Ontario building software for the things people do together.** Recording a parent’s stories. Finding a fourth player for doubles. Deciding when an AI draft is ready to share.
 
-[**Play Tracecheck →**](https://solaview.github.io/tracecheck/) · [中文体验](https://solaview.github.io/tracecheck/#zh) · [Grok 4.7 report](https://solaview.github.io/tracecheck/report/) · [Our team](https://www.solaview.ca/team/)
+[**Play Tracecheck →**](https://solaview.github.io/tracecheck/) · [中文体验](https://solaview.github.io/tracecheck/#zh) · [Grok 4.7 report](https://solaview.github.io/tracecheck/report/) · [Our team](https://www.solaview.ca/team/) · [@SolaViewHQ on X](https://x.com/SolaViewHQ)
 
 ## What we’re building
 
