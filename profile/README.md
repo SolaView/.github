@@ -17,7 +17,7 @@
 
 **[SportHop](https://www.solaview.ca/products/sporthop/)**　Find a badminton or pickleball game in Greater Toronto. Host a session, fill the court and manage the waitlist.
 
-**[Hyperplane](https://www.solaview.ca/products/hyperplane/)**　Give AI agents the project sources. Follow their work, check what changed and decide what can go out.
+**[SolaOS](https://www.solaview.ca/products/solaos/)**　Give AI agents the project sources. Follow their work, check what changed and decide what can go out.
 
 ## How much can one word change?
 
